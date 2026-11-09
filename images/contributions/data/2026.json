@@ -1,6 +1,6 @@
 {
   "contributionCalendar": {
-    "totalContributions": 813,
+    "totalContributions": 855,
     "weeks": [
       {
         "contributionDays": [
@@ -1158,7 +1158,7 @@
           },
           {
             "date": "2026-09-10",
-            "contributionCount": 0
+            "contributionCount": 5
           },
           {
             "date": "2026-09-11",
@@ -1174,7 +1174,7 @@
         "contributionDays": [
           {
             "date": "2026-09-13",
-            "contributionCount": 0
+            "contributionCount": 6
           },
           {
             "date": "2026-09-14",
@@ -1182,7 +1182,7 @@
           },
           {
             "date": "2026-09-15",
-            "contributionCount": 3
+            "contributionCount": 2
           },
           {
             "date": "2026-09-16",
@@ -1218,7 +1218,7 @@
           },
           {
             "date": "2026-09-23",
-            "contributionCount": 3
+            "contributionCount": 5
           },
           {
             "date": "2026-09-24",
@@ -1386,7 +1386,7 @@
           },
           {
             "date": "2026-10-30",
-            "contributionCount": 8
+            "contributionCount": 9
           },
           {
             "date": "2026-10-31",
@@ -1402,23 +1402,23 @@
           },
           {
             "date": "2026-11-02",
-            "contributionCount": 0
+            "contributionCount": 1
           },
           {
             "date": "2026-11-03",
-            "contributionCount": 0
+            "contributionCount": 3
           },
           {
             "date": "2026-11-04",
-            "contributionCount": 0
+            "contributionCount": 5
           },
           {
             "date": "2026-11-05",
-            "contributionCount": 0
+            "contributionCount": 5
           },
           {
             "date": "2026-11-06",
-            "contributionCount": 0
+            "contributionCount": 10
           },
           {
             "date": "2026-11-07",
@@ -1430,11 +1430,11 @@
         "contributionDays": [
           {
             "date": "2026-11-08",
-            "contributionCount": 0
+            "contributionCount": 2
           },
           {
             "date": "2026-11-09",
-            "contributionCount": 0
+            "contributionCount": 3
           },
           {
             "date": "2026-11-10",
@@ -1676,7 +1676,7 @@
       }
     ]
   },
-  "totalCommitContributions": 506,
+  "totalCommitContributions": 538,
   "totalPullRequestContributions": 95,
   "totalPullRequestReviewContributions": 14,
   "totalIssueContributions": 5,
@@ -1695,7 +1695,7 @@
         "nameWithOwner": "kbrock/dotfiles"
       },
       "contributions": {
-        "totalCount": 47
+        "totalCount": 53
       }
     },
     {
@@ -1704,6 +1704,22 @@
       },
       "contributions": {
         "totalCount": 44
+      }
+    },
+    {
+      "repository": {
+        "nameWithOwner": "kbrock/mac-media"
+      },
+      "contributions": {
+        "totalCount": 42
+      }
+    },
+    {
+      "repository": {
+        "nameWithOwner": "kbrock/bin"
+      },
+      "contributions": {
+        "totalCount": 42
       }
     },
     {
@@ -1732,26 +1748,10 @@
     },
     {
       "repository": {
-        "nameWithOwner": "kbrock/bin"
-      },
-      "contributions": {
-        "totalCount": 33
-      }
-    },
-    {
-      "repository": {
         "nameWithOwner": "kbrock/kbrock"
       },
       "contributions": {
         "totalCount": 29
-      }
-    },
-    {
-      "repository": {
-        "nameWithOwner": "kbrock/mac-media"
-      },
-      "contributions": {
-        "totalCount": 25
       }
     },
     {
