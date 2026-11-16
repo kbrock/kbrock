@@ -1,6 +1,6 @@
 {
   "contributionCalendar": {
-    "totalContributions": 855,
+    "totalContributions": 981,
     "weeks": [
       {
         "contributionDays": [
@@ -1358,7 +1358,7 @@
           },
           {
             "date": "2026-10-24",
-            "contributionCount": 10
+            "contributionCount": 15
           }
         ]
       },
@@ -1366,11 +1366,11 @@
         "contributionDays": [
           {
             "date": "2026-10-25",
-            "contributionCount": 9
+            "contributionCount": 14
           },
           {
             "date": "2026-10-26",
-            "contributionCount": 5
+            "contributionCount": 6
           },
           {
             "date": "2026-10-27",
@@ -1386,11 +1386,11 @@
           },
           {
             "date": "2026-10-30",
-            "contributionCount": 9
+            "contributionCount": 11
           },
           {
             "date": "2026-10-31",
-            "contributionCount": 1
+            "contributionCount": 12
           }
         ]
       },
@@ -1410,15 +1410,15 @@
           },
           {
             "date": "2026-11-04",
-            "contributionCount": 5
+            "contributionCount": 14
           },
           {
             "date": "2026-11-05",
-            "contributionCount": 5
+            "contributionCount": 7
           },
           {
             "date": "2026-11-06",
-            "contributionCount": 10
+            "contributionCount": 15
           },
           {
             "date": "2026-11-07",
@@ -1434,23 +1434,23 @@
           },
           {
             "date": "2026-11-09",
-            "contributionCount": 3
+            "contributionCount": 27
           },
           {
             "date": "2026-11-10",
-            "contributionCount": 0
+            "contributionCount": 43
           },
           {
             "date": "2026-11-11",
-            "contributionCount": 0
+            "contributionCount": 7
           },
           {
             "date": "2026-11-12",
-            "contributionCount": 0
+            "contributionCount": 2
           },
           {
             "date": "2026-11-13",
-            "contributionCount": 0
+            "contributionCount": 7
           },
           {
             "date": "2026-11-14",
@@ -1462,7 +1462,7 @@
         "contributionDays": [
           {
             "date": "2026-11-15",
-            "contributionCount": 0
+            "contributionCount": 3
           },
           {
             "date": "2026-11-16",
@@ -1676,11 +1676,11 @@
       }
     ]
   },
-  "totalCommitContributions": 538,
-  "totalPullRequestContributions": 95,
-  "totalPullRequestReviewContributions": 14,
-  "totalIssueContributions": 5,
-  "totalRepositoriesWithContributedCommits": 24,
+  "totalCommitContributions": 647,
+  "totalPullRequestContributions": 96,
+  "totalPullRequestReviewContributions": 15,
+  "totalIssueContributions": 6,
+  "totalRepositoriesWithContributedCommits": 25,
   "commitContributionsByRepository": [
     {
       "repository": {
@@ -1692,10 +1692,26 @@
     },
     {
       "repository": {
+        "nameWithOwner": "kbrock/granular-git"
+      },
+      "contributions": {
+        "totalCount": 89
+      }
+    },
+    {
+      "repository": {
         "nameWithOwner": "kbrock/dotfiles"
       },
       "contributions": {
-        "totalCount": 53
+        "totalCount": 65
+      }
+    },
+    {
+      "repository": {
+        "nameWithOwner": "kbrock/bin"
+      },
+      "contributions": {
+        "totalCount": 45
       }
     },
     {
@@ -1716,14 +1732,6 @@
     },
     {
       "repository": {
-        "nameWithOwner": "kbrock/bin"
-      },
-      "contributions": {
-        "totalCount": 42
-      }
-    },
-    {
-      "repository": {
         "nameWithOwner": "kbrock/arel_attribute"
       },
       "contributions": {
@@ -1732,7 +1740,7 @@
     },
     {
       "repository": {
-        "nameWithOwner": "kbrock/tree-bench"
+        "nameWithOwner": "kbrock/sonic-pi-songs"
       },
       "contributions": {
         "totalCount": 37
@@ -1740,7 +1748,7 @@
     },
     {
       "repository": {
-        "nameWithOwner": "kbrock/sonic-pi-songs"
+        "nameWithOwner": "kbrock/tree-bench"
       },
       "contributions": {
         "totalCount": 37
@@ -1759,7 +1767,15 @@
         "nameWithOwner": "kbrock/help_explain"
       },
       "contributions": {
-        "totalCount": 11
+        "totalCount": 14
+      }
+    },
+    {
+      "repository": {
+        "nameWithOwner": "kbrock/johnny_five_sample"
+      },
+      "contributions": {
+        "totalCount": 12
       }
     },
     {
@@ -1773,14 +1789,6 @@
     {
       "repository": {
         "nameWithOwner": "kbrock/hello_roda"
-      },
-      "contributions": {
-        "totalCount": 10
-      }
-    },
-    {
-      "repository": {
-        "nameWithOwner": "kbrock/johnny_five_sample"
       },
       "contributions": {
         "totalCount": 10
@@ -1844,15 +1852,7 @@
     },
     {
       "repository": {
-        "nameWithOwner": "kbrock/audio_book_creator"
-      },
-      "contributions": {
-        "totalCount": 1
-      }
-    },
-    {
-      "repository": {
-        "nameWithOwner": "MiniProfiler/rack-mini-profiler"
+        "nameWithOwner": "sonic-pi-net/sonic-pi"
       },
       "contributions": {
         "totalCount": 1
@@ -1868,7 +1868,15 @@
     },
     {
       "repository": {
-        "nameWithOwner": "sonic-pi-net/sonic-pi"
+        "nameWithOwner": "kbrock/audio_book_creator"
+      },
+      "contributions": {
+        "totalCount": 1
+      }
+    },
+    {
+      "repository": {
+        "nameWithOwner": "MiniProfiler/rack-mini-profiler"
       },
       "contributions": {
         "totalCount": 1
