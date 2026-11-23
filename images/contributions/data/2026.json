@@ -1,6 +1,6 @@
 {
   "contributionCalendar": {
-    "totalContributions": 981,
+    "totalContributions": 1087,
     "weeks": [
       {
         "contributionDays": [
@@ -1434,7 +1434,7 @@
           },
           {
             "date": "2026-11-09",
-            "contributionCount": 27
+            "contributionCount": 32
           },
           {
             "date": "2026-11-10",
@@ -1442,7 +1442,7 @@
           },
           {
             "date": "2026-11-11",
-            "contributionCount": 7
+            "contributionCount": 14
           },
           {
             "date": "2026-11-12",
@@ -1450,11 +1450,11 @@
           },
           {
             "date": "2026-11-13",
-            "contributionCount": 7
+            "contributionCount": 9
           },
           {
             "date": "2026-11-14",
-            "contributionCount": 0
+            "contributionCount": 6
           }
         ]
       },
@@ -1462,27 +1462,27 @@
         "contributionDays": [
           {
             "date": "2026-11-15",
-            "contributionCount": 3
+            "contributionCount": 10
           },
           {
             "date": "2026-11-16",
-            "contributionCount": 0
+            "contributionCount": 22
           },
           {
             "date": "2026-11-17",
-            "contributionCount": 0
+            "contributionCount": 5
           },
           {
             "date": "2026-11-18",
-            "contributionCount": 0
+            "contributionCount": 11
           },
           {
             "date": "2026-11-19",
-            "contributionCount": 0
+            "contributionCount": 5
           },
           {
             "date": "2026-11-20",
-            "contributionCount": 0
+            "contributionCount": 14
           },
           {
             "date": "2026-11-21",
@@ -1494,11 +1494,11 @@
         "contributionDays": [
           {
             "date": "2026-11-22",
-            "contributionCount": 0
+            "contributionCount": 20
           },
           {
             "date": "2026-11-23",
-            "contributionCount": 0
+            "contributionCount": 2
           },
           {
             "date": "2026-11-24",
@@ -1676,12 +1676,20 @@
       }
     ]
   },
-  "totalCommitContributions": 647,
+  "totalCommitContributions": 737,
   "totalPullRequestContributions": 96,
   "totalPullRequestReviewContributions": 15,
   "totalIssueContributions": 6,
   "totalRepositoriesWithContributedCommits": 25,
   "commitContributionsByRepository": [
+    {
+      "repository": {
+        "nameWithOwner": "kbrock/granular-git"
+      },
+      "contributions": {
+        "totalCount": 152
+      }
+    },
     {
       "repository": {
         "nameWithOwner": "stefankroes/ancestry"
@@ -1692,18 +1700,18 @@
     },
     {
       "repository": {
-        "nameWithOwner": "kbrock/granular-git"
+        "nameWithOwner": "kbrock/dotfiles"
       },
       "contributions": {
-        "totalCount": 89
+        "totalCount": 81
       }
     },
     {
       "repository": {
-        "nameWithOwner": "kbrock/dotfiles"
+        "nameWithOwner": "kbrock/mac-media"
       },
       "contributions": {
-        "totalCount": 65
+        "totalCount": 53
       }
     },
     {
@@ -1720,14 +1728,6 @@
       },
       "contributions": {
         "totalCount": 44
-      }
-    },
-    {
-      "repository": {
-        "nameWithOwner": "kbrock/mac-media"
-      },
-      "contributions": {
-        "totalCount": 42
       }
     },
     {
